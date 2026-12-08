@@ -1,6 +1,8 @@
 # Imagen base ligera con Node.js 22.
 # La variante alpine utiliza una distribución Linux mínima,
 # lo que permite reducir el tamaño final de la imagen.
+# Fix it: se usa la variante Alpine de Node.js como base para reducir la superficie de ataque;
+# con ella el informe de OSV-Scanner no muestra ninguna vulnerabilidad con FIX AVAILABLE.
 FROM node:22-alpine
 
 # Establece /app como directorio de trabajo dentro del contenedor.
